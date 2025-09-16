@@ -1,0 +1,1 @@
+# azure-ai-newspaper-ocr
